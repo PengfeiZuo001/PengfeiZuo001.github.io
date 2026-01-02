@@ -5,9 +5,25 @@ main:
   - name: Home
     url: /
     weight: 10
-  - name: Topics
-    url: tags/
+  - name: Blogs
+    url: blog/
     weight: 20
-  - name: Uses
-    url: uses/
+  - name: Research
+    url: research/
     weight: 30
+  - name: Software
+    url: software/
+    weight: 40
+  - name: Gallery
+    url: gallery/
+    weight: 50
+  - name: Interesting
+    url: interesting/
+    weight: 60
+  - name: Uses
+    url: uses
+    weight: 70
+  - name: Others
+    url: others/
+    weight: 80
+    

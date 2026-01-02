@@ -1,11 +1,11 @@
 ---
-title: 🧠 Sharpen your thinking with a second brain
-summary: Create a personal knowledge base and share your knowledge with your peers.
+title: Hey, how are you
+summary: Hey, how are you
 date: 2023-10-26
 authors:
   - admin
 tags:
-  - Second Brain
+  - Blog
   - Markdown
 image:
   caption: 'Image credit: [**Unsplash**](https://unsplash.com)'

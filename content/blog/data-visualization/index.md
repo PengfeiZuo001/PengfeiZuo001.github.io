@@ -9,7 +9,10 @@ tags:
   - Hugo Blox
   - Markdown
 image:
+  filename: 'LA.jpg'
   caption: 'Image credit: [**Unsplash**](https://unsplash.com)'
+  focal_point: "Top"        # Smart, Center, Top, Left, Right, Bottom
+  preview_only: false
 ---
 
 Hugo Blox is designed to give technical content creators a seamless experience. You can focus on the content and Hugo Blox handles the rest.

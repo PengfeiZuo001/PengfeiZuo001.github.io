@@ -1,12 +1,13 @@
 ---
 title: 'Home'
-date: 2023-10-24
+date: 2025-11-06
 type: landing
 sections:
   - block: resume-biography
     content:
       # The user's folder name in content/authors/
       username: admin
+    
     design:
       spacing:
         padding: [0, 0, 0, 0]
@@ -24,4 +25,5 @@ sections:
     design:
       spacing:
         padding: ['3rem', 0, '6rem', 0]
+        
 ---
